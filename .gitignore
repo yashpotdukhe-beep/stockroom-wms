@@ -1,0 +1,17 @@
+/data/
+/.build/
+.venv/
+__pycache__/
+*.py[cod]
+*.db*
+*.sqlite*
+*.class
+*.log
+*.zip
+*.csv
+.env*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+/Stockroom-Demo.html

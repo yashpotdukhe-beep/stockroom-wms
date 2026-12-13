@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- backend -->
+  <title>Stockroom • Warehouse management</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="demo.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <aside>
+    <a class="brand" href="#Dashboard">
+      <svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true">
+        <rect width="36" height="36" rx="11" fill="#3456ed"/>
+        <path d="m7 13 11-6 11 6-11 6z" fill="white"/>
+        <path d="m7 18 11 6 11-6M7 23l11 6 11-6" fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round"/>
+      </svg>Stockroom
+    </a>
+    <nav aria-label="Main navigation"></nav>
+    <footer><div id="storage"></div><a href="#Guide">Workspace guide →</a></footer>
+  </aside>
+  <main>
+    <header><div><div id="crumb"></div><h1>Dashboard</h1></div><div class="actions"></div></header>
+    <div id="message" role="status" aria-live="polite"></div>
+    <div id="view"><section>Loading inventory… If this message stays here, extract the entire ZIP before opening index.html.</section></div>
+    <noscript>Enable JavaScript to use Stockroom.</noscript>
+  </main>
+</body>
+</html>
