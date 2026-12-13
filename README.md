@@ -118,3 +118,9 @@ erDiagram
 This is a single-user portfolio project. It listens only on the loopback interface and has no authentication. Use sample data for demonstrations. Browser mode is intended for one tab. The server loads full movement history, so large datasets would require pagination and aggregated balances.
 
 If a bookmarked localhost address fails, restart the launcher and copy the newly printed address. If startup fails, open the extracted folder in a terminal and run `python app.py --no-java` to see the error. If the UI has no styles, ensure you extracted the whole archive. Back up the SQLite file with the app stopped. Never commit local databases, exports or passwords.
+
+
+## Contributors
+
+- **[yashpotdukhe-beep](https://github.com/yashpotdukhe-beep)** defined the project requirements and published Stockroom.
+- **ChatGPT (OpenAI)** assisted with application design, implementation, automated tests and documentation.
